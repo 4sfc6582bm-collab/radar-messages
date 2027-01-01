@@ -2,13 +2,13 @@
   "target": {
     "scope": "all"
   },
-  "enabled": true,
+  "enabled": false,
   "message": "اللهم صل وسلم على نبينا محمد ﷺ ",
   "color": "#011d57",
   "textColor": "#ffffff",
   "fontSize": 18,
   "fontWeight": 700,
   "duration": 8,
-  "start": "2026-12-18T06:00:00+03:00",
-  "end": "2026-12-18T18:00:00+03:00"
+  "start": "2027-01-01T19:17:00+03:00",
+  "end": "2027-01-01T20:17:00+03:00"
 }
