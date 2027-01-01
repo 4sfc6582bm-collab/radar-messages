@@ -3,12 +3,13 @@
     "scope": "all"
   },
   "enabled": true,
-  "message": "اللهم صل وسلم على نبينا محمد ﷺ ",
-  "color": "#011d57",
-  "textColor": "#ffffff",
+  "title": "رادار الأمطار",
+  "message": "مساء الخير",
+  "color": "#e9e9eb",
+  "textColor": "#111111",
   "fontSize": 18,
-  "fontWeight": 700,
-  "duration": 8,
-  "start": "2027-01-01T19:17:00+03:00",
-  "end": "2027-01-01T20:17:00+03:00"
+  "fontWeight": 400,
+  "duration": 5,
+  "start": "2027-01-01T17:24:21.771Z",
+  "end": "2027-01-08T17:24:21.771Z"
 }
