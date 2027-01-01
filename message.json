@@ -2,7 +2,7 @@
   "target": {
     "scope": "all"
   },
-  "enabled": false,
+  "enabled": true,
   "message": "اللهم صل وسلم على نبينا محمد ﷺ ",
   "color": "#011d57",
   "textColor": "#ffffff",
