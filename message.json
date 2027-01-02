@@ -3,13 +3,13 @@
     "scope": "all"
   },
   "enabled": true,
-  "title": "اشعار تجريبي",
-  "message": "هل وصلك الاشعار ؟",
+  "title": "رادار الأمطار",
+  "message": "صباح الخير",
   "color": "#e9e9eb",
   "textColor": "#111111",
   "fontSize": 18,
   "fontWeight": 400,
   "duration": 5,
-  "start": "2027-01-01T22:03:43.209Z",
-  "end": "2027-01-08T22:03:43.209Z"
+  "start": "2027-01-02T00:51:21.982Z",
+  "end": "2027-01-09T00:51:21.982Z"
 }
